@@ -1,0 +1,1 @@
+Alright why [Cogs](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html)? There comes a point where your code becomes spaghetti *as in complicated and a mess*, and you obviously want your code to be perfect and not jumbled, and with Cogs you can organize **a collection of commands, listeners, and some state into one class. Cogs allow you to do just that.**
